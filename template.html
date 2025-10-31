@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[JUDUL MATERI] - Rangkuman Materi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-[#0a0e27] via-[#1a1f3a] to-[#0d1128] text-white">
+    
+    <!-- Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Animated Grid -->
+    <div class="animated-grid"></div>
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-[#0a0e27]/90 backdrop-blur-xl shadow-lg shadow-yellow-900/10">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-yellow-400 via-yellow-300 to-yellow-200 bg-clip-text text-transparent flex items-center gap-2">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center shadow-lg shadow-yellow-500/50">
+                    <svg class="w-6 h-6 text-[#0a0e27]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                </div>
+                MATERI
+            </a>
+
+            <a href="index.html" class="px-6 py-2 border-2 border-yellow-400/50 text-yellow-400 rounded-full font-semibold hover:bg-yellow-400/10 hover:border-yellow-400 transition-all duration-300">
+                Kembali ke Portfolio
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[60vh] flex items-center justify-center px-6 pt-32 pb-20">
+        <div class="max-w-5xl w-full text-center relative z-10 fade-in-up">
+            <div class="inline-block mb-6">
+                <span class="px-6 py-2 rounded-full bg-gradient-to-r from-yellow-400/20 to-yellow-600/20 border border-yellow-400/30 text-yellow-300 text-sm font-semibold backdrop-blur-sm">
+                    📚 Rangkuman Materi
+                </span>
+            </div>
+            
+            <!-- GANTI: Judul Materi -->
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                <span class="bg-gradient-to-r from-white via-yellow-100 to-yellow-400 bg-clip-text text-transparent">
+                    [JUDUL MATERI ANDA]
+                </span>
+            </h1>
+            
+            <!-- GANTI: Deskripsi Singkat -->
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
+                [Deskripsi singkat tentang materi yang akan dibahas dalam halaman ini]
+            </p>
+
+            <!-- OPSIONAL: Quick Stats - Sesuaikan dengan materi Anda -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12 max-w-3xl mx-auto">
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-4 border border-yellow-400/20 backdrop-blur-sm">
+                    <div class="text-3xl font-bold text-yellow-400">[#]</div>
+                    <div class="text-sm text-gray-400">[Label]</div>
+                </div>
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-4 border border-yellow-400/20 backdrop-blur-sm">
+                    <div class="text-3xl font-bold text-yellow-400">[#]</div>
+                    <div class="text-sm text-gray-400">[Label]</div>
+                </div>
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-4 border border-yellow-400/20 backdrop-blur-sm">
+                    <div class="text-3xl font-bold text-yellow-400">[#]</div>
+                    <div class="text-sm text-gray-400">[Label]</div>
+                </div>
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-4 border border-yellow-400/20 backdrop-blur-sm">
+                    <div class="text-3xl font-bold text-yellow-400">[#]</div>
+                    <div class="text-sm text-gray-400">[Label]</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="relative py-20 px-6">
+        <div class="max-w-7xl mx-auto relative z-10">
+            
+            <!-- ============================================ -->
+            <!-- TEMPLATE 1: Section dengan Icon Header -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <!-- GANTI: Warna gradient (from-blue-500 to-cyan-500) dan icon -->
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <!-- GANTI: Judul Section -->
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        [Judul Section]
+                    </h2>
+                </div>
+
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm section-card">
+                    <!-- GANTI: Konten -->
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        [Teks penjelasan atau deskripsi tentang topik ini]
+                    </p>
+
+                    <!-- OPSIONAL: Tambahkan list, bullet points, atau konten lainnya -->
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3 text-gray-300">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span>[Poin pertama]</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-gray-300">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span>[Poin kedua]</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 2: Grid Cards (2 Kolom) -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        [Judul Section Cards]
+                    </h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Card 1 -->
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-white mb-2">[Judul Card 1]</h3>
+                                <p class="text-gray-400">[Deskripsi singkat tentang card ini]</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-white mb-2">[Judul Card 2]</h3>
+                                <p class="text-gray-400">[Deskripsi singkat tentang card ini]</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tambahkan card lainnya sesuai kebutuhan -->
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 3: Timeline / Step by Step -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        [Judul Timeline/Langkah]
+                    </h2>
+                </div>
+
+                <div class="space-y-6">
+                    <!-- Timeline Item 1 -->
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    1
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">[Langkah 1]</h3>
+                                <p class="text-gray-400 mb-4">[Penjelasan langkah pertama]</p>
+                                
+                                <!-- OPSIONAL: Sub-points -->
+                                <ul class="space-y-2">
+                                    <li class="flex items-start gap-2 text-gray-300">
+                                        <svg class="w-5 h-5 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span>[Detail 1]</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-gray-300">
+                                        <svg class="w-5 h-5 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span>[Detail 2]</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    2
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">[Langkah 2]</h3>
+                                <p class="text-gray-400 mb-4">[Penjelasan langkah kedua]</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tambahkan timeline item lainnya -->
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 4: Grid Cards 3 Kolom -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500 to-red-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        [Judul Section 3 Kolom]
+                    </h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Item 1 -->
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-white">[Item 1]</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm">[Deskripsi singkat item 1]</p>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-white">[Item 2]</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm">[Deskripsi singkat item 2]</p>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-white">[Item 3]</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm">[Deskripsi singkat item 3]</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 5: Quote/Highlight Box -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <div class="bg-yellow-400/10 border-l-4 border-yellow-400 rounded-r-2xl p-8">
+                    <div class="flex items-start gap-4">
+                        <svg class="w-10 h-10 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                        </svg>
+                        <div>
+                            <p class="text-gray-300 text-lg italic leading-relaxed">
+                                "[Quote atau highlight penting dari materi]"
+                            </p>
+                            <p class="text-gray-500 text-sm mt-4">— [Sumber atau Catatan]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 6: Comparison Table -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <h3 class="text-3xl font-bold text-center bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent mb-8">
+                    [Judul Tabel Perbandingan]
+                </h3>
+                
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="border-b border-yellow-400/20">
+                                <th class="pb-4 text-yellow-400 font-bold text-lg">[Header 1]</th>
+                                <th class="pb-4 text-yellow-400 font-bold text-lg">[Header 2]</th>
+                                <th class="pb-4 text-yellow-400 font-bold text-lg">[Header 3]</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-300">
+                            <tr class="border-b border-yellow-400/10">
+                                <td class="py-4 font-semibold">[Baris 2 Col 1]</td>
+                                <td class="py-4">[Baris 2 Col 2]</td>
+                                <td class="py-4">[Baris 2 Col 3]</td>
+                            </tr>
+                            <tr class="border-b border-yellow-400/10">
+                                <td class="py-4 font-semibold">[Baris 3 Col 1]</td>
+                                <td class="py-4">[Baris 3 Col 2]</td>
+                                <td class="py-4">[Baris 3 Col 3]</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 font-semibold">[Baris 4 Col 1]</td>
+                                <td class="py-4">[Baris 4 Col 2]</td>
+                                <td class="py-4">[Baris 4 Col 3]</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 7: Kelebihan vs Kekurangan (Side by Side) -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-500 to-orange-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        [Judul Perbandingan]
+                    </h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Kelebihan -->
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center">
+                                <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-2xl font-bold text-white">Kelebihan</h4>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <h5 class="text-green-400 font-semibold mb-3 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                Keunggulan:
+                            </h5>
+                            <ul class="space-y-2 ml-7">
+                                <li class="text-gray-400 text-sm">• [Kelebihan 1]</li>
+                                <li class="text-gray-400 text-sm">• [Kelebihan 2]</li>
+                                <li class="text-gray-400 text-sm">• [Kelebihan 3]</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Kekurangan -->
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-red-500 to-pink-500 flex items-center justify-center">
+                                <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-2xl font-bold text-white">Kekurangan</h4>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <h5 class="text-red-400 font-semibold mb-3 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                                </svg>
+                                Keterbatasan:
+                            </h5>
+                            <ul class="space-y-2 ml-7">
+                                <li class="text-gray-400 text-sm">• [Kekurangan 1]</li>
+                                <li class="text-gray-400 text-sm">• [Kekurangan 2]</li>
+                                <li class="text-gray-400 text-sm">• [Kekurangan 3]</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 8: Code Block / Example Box -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        [Contoh Kode/Formula]
+                    </h2>
+                </div>
+
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm">
+                    <div class="bg-[#0a0e27] rounded-xl p-6 border border-yellow-400/10 overflow-x-auto">
+                        <pre class="text-gray-300 text-sm font-mono"><code>[Paste kode atau contoh di sini]
+
+// Contoh:
+function example() {
+    return "Hello World";
+}
+
+// atau formula matematika
+// x = (-b ± √(b² - 4ac)) / 2a</code></pre>
+                    </div>
+                    <p class="text-gray-400 mt-4 text-sm italic">[Penjelasan tentang kode atau contoh di atas]</p>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 9: Numbered List dengan Icon -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-pink-500 to-red-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        [Langkah-langkah/Prosedur]
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="flex gap-4 items-start bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center flex-shrink-0 font-bold text-white">
+                            1
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">[Judul Langkah 1]</h4>
+                            <p class="text-gray-400">[Penjelasan detail langkah pertama]</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-start bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center flex-shrink-0 font-bold text-white">
+                            2
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">[Judul Langkah 2]</h4>
+                            <p class="text-gray-400">[Penjelasan detail langkah kedua]</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-start bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center flex-shrink-0 font-bold text-white">
+                            3
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">[Judul Langkah 3]</h4>
+                            <p class="text-gray-400">[Penjelasan detail langkah ketiga]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- TEMPLATE 10: Info Box / Alert -->
+            <!-- ============================================ -->
+            <div class="mb-20 fade-in-up">
+                <!-- Info Box -->
+                <div class="bg-blue-500/10 border-l-4 border-blue-500 rounded-r-xl p-6 mb-6">
+                    <div class="flex items-start gap-4">
+                        <svg class="w-6 h-6 text-blue-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <div>
+                            <h4 class="text-blue-400 font-semibold mb-2">ℹ️ Informasi Penting</h4>
+                            <p class="text-gray-300">[Informasi tambahan yang perlu diperhatikan]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Warning Box -->
+                <div class="bg-yellow-500/10 border-l-4 border-yellow-500 rounded-r-xl p-6 mb-6">
+                    <div class="flex items-start gap-4">
+                        <svg class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                        </svg>
+                        <div>
+                            <h4 class="text-yellow-400 font-semibold mb-2">⚠️ Peringatan</h4>
+                            <p class="text-gray-300">[Hal-hal yang perlu diwaspadai atau diperhatikan]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Success Box -->
+                <div class="bg-green-500/10 border-l-4 border-green-500 rounded-r-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <svg class="w-6 h-6 text-green-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <div>
+                            <h4 class="text-green-400 font-semibold mb-2">✅ Tips & Best Practice</h4>
+                            <p class="text-gray-300">[Tips atau praktik terbaik yang direkomendasikan]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- Kesimpulan (Selalu ada di akhir) -->
+            <!-- ============================================ -->
+            <div class="fade-in-up">
+                <div class="bg-gradient-to-br from-yellow-400/10 via-purple-500/10 to-blue-500/10 rounded-3xl p-12 border-2 border-yellow-400/30 backdrop-blur-sm text-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-yellow-500/50">
+                        <svg class="w-8 h-8 text-[#0a0e27]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white via-yellow-100 to-yellow-400 bg-clip-text text-transparent mb-6">
+                        Kesimpulan
+                    </h2>
+                    
+                    <p class="text-xl text-gray-300 leading-relaxed max-w-4xl mx-auto">
+                        [Tulis kesimpulan dari materi yang telah dibahas. Ringkas poin-poin penting dan takeaway utama untuk pembaca]
+                    </p>
+
+                    <!-- OPSIONAL: Key Takeaways Icons -->
+                    <div class="grid grid-cols-3 gap-6 mt-12 max-w-3xl mx-auto">
+                        <div class="text-center">
+                            <div class="text-4xl mb-2">🎯</div>
+                            <div class="text-sm text-gray-400">[Takeaway 1]</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl mb-2">🚀</div>
+                            <div class="text-sm text-gray-400">[Takeaway 2]</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl mb-2">💡</div>
+                            <div class="text-sm text-gray-400">[Takeaway 3]</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative border-t border-yellow-400/20 py-8">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-gray-500">
+                &copy; 2025 Rangkuman Materi. Dibuat dengan 
+                <span class="text-yellow-400">dedikasi</span> untuk pembelajaran
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

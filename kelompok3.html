@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing Plan - Rangkuman Materi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-[#0a0e27] via-[#1a1f3a] to-[#0d1128] text-white">
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="animated-grid"></div>
+
+    <header class="fixed top-0 w-full z-50 bg-[#0a0e27]/90 backdrop-blur-xl shadow-lg shadow-yellow-900/10">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-yellow-400 via-yellow-300 to-yellow-200 bg-clip-text text-transparent flex items-center gap-2">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center shadow-lg shadow-yellow-500/50">
+                    <svg class="w-6 h-6 text-[#0a0e27]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                </div>
+                MATERI
+            </a>
+
+            <a href="index.html" class="px-6 py-2 border-2 border-yellow-400/50 text-yellow-400 rounded-full font-semibold hover:bg-yellow-400/10 hover:border-yellow-400 transition-all duration-300">
+                Kembali ke Portfolio
+            </a>
+        </nav>
+    </header>
+
+    <section class="relative min-h-[60vh] flex items-center justify-center px-6 pt-32 pb-10">
+        <div class="max-w-5xl w-full text-center relative z-10 fade-in-up">
+            <div class="inline-block mb-6">
+                <span class="px-6 py-2 rounded-full bg-gradient-to-r from-yellow-400/20 to-yellow-600/20 border border-yellow-400/30 text-yellow-300 text-sm font-semibold backdrop-blur-sm">
+                    📚 Rangkuman Materi
+                </span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                <span class="bg-gradient-to-r from-white via-yellow-100 to-yellow-400 bg-clip-text text-transparent">
+                    Testing Plan
+                </span>
+            </h1>
+            
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
+                Halaman ini membahas tentang Testing Plan (Rencana Pengujian), sebuah panduan penting dalam proses pengujian perangkat lunak.
+            </p>
+        </div>
+    </section>
+
+    <section class="relative py-20 px-6">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Apa itu Testing Plan?
+                    </h2>
+                </div>
+
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm section-card">
+                    <div class="prose prose-invert max-w-none">
+                        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                            <span class="text-yellow-400 font-semibold">Testing Plan</span> adalah dokumen yang menjelaskan bagaimana proses pengujian perangkat lunak akan dilakukan.
+                        </p>
+
+                        <div class="bg-blue-500/10 border-l-4 border-blue-500 rounded-r-xl p-6 mb-6">
+                            <div class="flex items-start gap-4">
+                                <svg class="w-6 h-6 text-blue-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <div>
+                                    <p class="text-gray-300">Dokumen ini memuat ruang lingkup, strategi, sumber daya (tim, alat, data), dan jadwal pelaksanaan pengujian, serta berfungsi sebagai acuan resmi bagi tim penguji.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Tujuan Testing Plan
+                    </h2>
+                </div>
+
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm section-card">
+                    <div class="prose prose-invert max-w-none">
+                        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                            Tujuannya adalah untuk memberikan gambaran jelas tentang apa yang akan diuji dan bagaimana cara mengujinya, memastikan pengujian menemukan kesalahan sebanyak mungkin, menjamin kualitas perangkat lunak, mengoptimalkan penggunaan waktu, biaya, dan tenaga, serta menyediakan dokumentasi untuk referensi dan evaluasi di proyek berikutnya.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Komponen Testing Plan (Berdasarkan Standar IEEE 829-1988)
+                    </h2>
+                </div>
+
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm section-card">
+                    <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                        Testing Plan memiliki 19 komponen penting, antara lain:
+                    </p>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">1</div>
+                                <h3 class="text-lg font-semibold text-white">Test Plan Identifier</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Penanda unik untuk dokumen rencana pengujian guna memudahkan pengelolaan dan revisi.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">2</div>
+                                <h3 class="text-lg font-semibold text-white">References</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Daftar dokumen pendukung, standar, atau sumber yang digunakan dalam pembuatan rencana pengujian.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">3</div>
+                                <h3 class="text-lg font-semibold text-white">Introduction</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Bagian pembuka yang menjelaskan tujuan, ruang lingkup, dan fokus pengujian secara umum.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">4</div>
+                                <h3 class="text-lg font-semibold text-white">Test Items</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Komponen, fitur, modul, atau artefak perangkat lunak yang akan diuji.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">5</div>
+                                <h3 class="text-lg font-semibold text-white">Software Risk Issues</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Potensi risiko yang dapat muncul dari perangkat lunak atau proses pengujiannya.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">6</div>
+                                <h3 class="text-lg font-semibold text-white">Features to be Tested</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Fitur atau fungsi perangkat lunak yang akan diuji dari sudut pandang pengguna.</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">7</div>
+                                <h3 class="text-lg font-semibold text-white">Features not to be Tested</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Daftar fitur yang dikecualikan dari pengujian beserta alasannya.</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">8</div>
+                                <h3 class="text-lg font-semibold text-white">Approach</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Strategi umum pengujian yang akan digunakan, meliputi tipe pengujian (unit, integrasi, sistem, acceptance), teknik pengujian (<i>black-box, white-box, gray-box</i>), dan metode pengujian (manual atau otomatis).</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">9</div>
+                                <h3 class="text-lg font-semibold text-white">Item Pass/Fail Criteria</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">
+                                Standar jelas untuk menentukan apakah suatu test item lulus atau gagal dalam pengujian.
+                            </p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">10</div>
+                                <h3 class="text-lg font-semibold text-white">Suspension Criteria and Resumption Requirements</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Kondisi di mana pengujian harus dihentikan sementara (Suspension Criteria) dan kondisi yang harus dipenuhi agar pengujian dapat dilanjutkan kembali (Resumption Requirements).</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">11</div>
+                                <h3 class="text-lg font-semibold text-white">Test Deliverables</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Dokumen, artefak, dan hasil nyata yang dihasilkan selama proses pengujian (misalnya, test plan, test case, laporan bug).</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">12</div>
+                                <h3 class="text-lg font-semibold text-white">Remaining Test Tasks</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Daftar pekerjaan pengujian yang belum selesai.</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">13</div>
+                                <h3 class="text-lg font-semibold text-white">Environmental Needs</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Spesifikasi dan konfigurasi lingkungan (hardware, software, data uji, dll.) yang diperlukan untuk pengujian.</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">14</div>
+                                <h3 class="text-lg font-semibold text-white">Staffing and Training Needs</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Kebutuhan personel dan pelatihan untuk menjalankan pengujian secara efektif.</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">15</div>
+                                <h3 class="text-lg font-semibold text-white">Kebutuhan personel dan pelatihan untuk menjalankan pengujian secara efektif.</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Pembagian tugas dan tanggung jawab anggota tim pengujian.</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">16</div>
+                                <h3 class="text-lg font-semibold text-white">Schedule</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Garis waktu pelaksanaan pengujian, termasuk milestone penting dan ketergantungan.</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">17</div>
+                                <h3 class="text-lg font-semibold text-white">Planning Risks and Contingencies</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">(Tidak dijelaskan detail di slide, tetapi merupakan bagian dari standar IEEE 829).</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">18</div>
+                                <h3 class="text-lg font-semibold text-white">Approvals</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Persetujuan dari semua pihak berkepentingan (manajer proyek, manajer pengujian) terhadap rencana pengujian.</p>
+                        </div>
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">19</div>
+                                <h3 class="text-lg font-semibold text-white">Glossary</h3>
+                            </div>
+                            <p class="text-gray-400 text-sm">Daftar istilah teknis atau singkatan yang digunakan dalam dokumen test plan beserta definisinya.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             
+            <div class="fade-in-up">
+                <div class="bg-gradient-to-br from-yellow-400/10 via-purple-500/10 to-blue-500/10 rounded-3xl p-12 border-2 border-yellow-400/30 backdrop-blur-sm text-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-yellow-500/50">
+                        <svg class="w-8 h-8 text-[#0a0e27]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white via-yellow-100 to-yellow-400 bg-clip-text text-transparent mb-6">
+                        Kesimpulan
+                    </h2>
+                    
+                    <p class="text-xl text-gray-300 leading-relaxed max-w-4xl mx-auto">
+                        Secara keseluruhan, Testing Plan adalah dokumen vital yang memastikan proses pengujian perangkat lunak berjalan terstruktur, efektif, dan efisien untuk menghasilkan produk berkualitas.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="relative border-t border-yellow-400/20 py-8">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-gray-500">
+                &copy; 2025 Rangkuman Materi. Dibuat dengan 
+                <span class="text-yellow-400">dedikasi</span> untuk pembelajaran
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Scenario, Test Case, dan Bug Report - Rangkuman Materi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-[#0a0e27] via-[#1a1f3a] to-[#0d1128] text-white">
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="animated-grid"></div>
+
+    <header class="fixed top-0 w-full z-50 bg-[#0a0e27]/90 backdrop-blur-xl shadow-lg shadow-yellow-900/10">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-yellow-400 via-yellow-300 to-yellow-200 bg-clip-text text-transparent flex items-center gap-2">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center shadow-lg shadow-yellow-500/50">
+                    <svg class="w-6 h-6 text-[#0a0e27]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                </div>
+                MATERI
+            </a>
+
+            <a href="index.html" class="px-6 py-2 border-2 border-yellow-400/50 text-yellow-400 rounded-full font-semibold hover:bg-yellow-400/10 hover:border-yellow-400 transition-all duration-300">
+                Kembali ke Portfolio
+            </a>
+        </nav>
+    </header>
+
+    <section class="relative min-h-[60vh] flex items-center justify-center px-6 pt-32 pb-10">
+        <div class="max-w-5xl w-full text-center relative z-10 fade-in-up">
+            <div class="inline-block mb-6">
+                <span class="px-6 py-2 rounded-full bg-gradient-to-r from-yellow-400/20 to-yellow-600/20 border border-yellow-400/30 text-yellow-300 text-sm font-semibold backdrop-blur-sm">
+                    📚 Rangkuman Materi
+                </span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                <span class="bg-gradient-to-r from-white via-yellow-100 to-yellow-400 bg-clip-text text-transparent">
+                    Test Scenario, Test Case, dan Bug Report
+                </span>
+            </h1>
+
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
+                Halaman ini membahas tiga elemen penting dalam pengujian perangkat lunak: Test Scenario, Test Case, dan Bug Report. Ketiganya saling melengkapi untuk memastikan aplikasi berfungsi sesuai harapan dan bebas dari kesalahan.
+            </p>
+        </div>
+    </section>
+
+    <section class="relative py-20 px-6">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Test Case
+                    </h2>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    1
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Definisi</h3>
+                                <p class="text-gray-400 mb-4">Gambaran umum tentang apa yang akan diuji untuk memastikan fungsi aplikasi sesuai kebutuhan. Ini menjawab pertanyaan "Apa yang harus diuji?"</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    2
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Template Sederhana</h3>
+                                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm overflow-x-auto">
+                                    <table class="w-full text-left">
+                                        <thead>
+                                            <tr class="border-b border-yellow-400/20">
+                                                <th class="pb-4 text-yellow-400 font-bold text-lg">Field</th>
+                                                <th class="pb-4 text-yellow-400 font-bold text-lg">Keterangan</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="text-gray-300">
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4">ID Scenario</td>
+                                                <td class="py-4">Nomor unik skenario</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4">Deskripsi</td>
+                                                <td class="py-4">Ringkasan skenario pengujian</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-4">Modul/Fitur</td>
+                                                <td class="py-4">Modul atau fitur yang diuji</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    3
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Contoh</h3>
+                                <p class="text-gray-400 mb-4">Untuk aplikasi BMI, skenarionya bisa "Periksa fungsi slider input" (TS001), "Periksa hasil perhitungan dan klasifikasi BMI" (TS002), dan "Periksa fungsi penyimpanan history BMI" (TS003).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Test Scenario
+                    </h2>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    1
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Definisi</h3>
+                                <p class="text-gray-400 mb-4">Langkah-langkah detail pengujian, termasuk input, proses, dan hasil yang diharapkan. Ini menjawab pertanyaan "Bagaimana melakukan pengujian?".</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    2
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Template Sederhana</h3>
+                                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm overflow-x-auto">
+                                    <table class="w-full text-left">
+                                        <thead>
+                                            <tr class="border-b border-yellow-400/20">
+                                                <th class="pb-4 text-yellow-400 font-bold text-lg">Field</th>
+                                                <th class="pb-4 text-yellow-400 font-bold text-lg">Keterangan</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="text-gray-300">
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4">ID Test Case</td>
+                                                <td class="py-4">Nomor unik test case</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4">Deskripsi</td>
+                                                <td class="py-4">Ringkasan singkat tentang pengujian</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-4">Precondition</td>
+                                                <td class="py-4">Kondisi awal sebelum pengujian</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-4">Test Steps</td>
+                                                <td class="py-4">Langkah-langkah detail pengujian</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-4">Test Data</td>
+                                                <td class="py-4">Data yang digunakan untuk pengujian</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-4">Expected Result</td>
+                                                <td class="py-4">Hasil yang diharapkan sesuai requirement</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-4">Actual Result</td>
+                                                <td class="py-4">Hasil aktual yang muncul setelah pengujian</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-4">Status</td>
+                                                <td class="py-4">Lulus/Gagal (Pass/Fail)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    3
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Contoh</h3>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start gap-3 text-gray-300">
+                                        <svg class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span><strong>Untuk TS001 (Slider Input): </strong>TC001 (Verifikasi slider input berat) dengan langkah menggeser slider ke nilai tertentu dan memeriksa tampilan label.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3 text-gray-300">
+                                        <svg class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span><strong>Untuk TS002 (Perhitungan & Klasifikasi BMI): </strong>TC003 (Verifikasi perhitungan BMI), TC004 (Verifikasi kategori Underweight), TC005 (Normal), TC006 (Overweight), dan TC007 (Obese) dengan data tinggi dan berat badan tertentu serta hasil BMI dan kategori yang diharapkan.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3 text-gray-300">
+                                        <svg class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span><strong>Untuk TS003 (Penyimpanan History BMI): </strong>TC008 (Verifikasi penyimpanan data history) dan TC009 (Verifikasi penyimpanan hasil BMI terbaru tanpa kehilangan data lama).</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-pink-500 to-red-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Test Scenario dan Test Case untuk Aplikasi BMI
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="flex gap-4 items-start bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <img src="asset/kelompok4a.png" alt="tes">
+                    </div>
+                    <div class="flex gap-4 items-start bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <img src="asset/kelompok4b.png" alt="tes">
+                    </div>
+                    <div class="flex gap-4 items-start bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <img src="asset/kelompok4c.png" alt="tes">
+                    </div>
+                    <div class="flex gap-4 items-start bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <img src="asset/kelompok4d.png" alt="tes">
+                    </div>
+                    <div class="flex gap-4 items-start bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <img src="asset/kelompok4e.png" alt="tes">
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Bug Report
+                    </h2>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    1
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Definisi</h3>
+                                <p class="text-gray-400 mb-4">Adalah laporan formal kesalahan atau masalah yang ditemukan pada sistem, berisi detail masalah, cara mereproduksinya, dan hasil aktual.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    2
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Cara Menghindari Bug</h3>
+                                <p class="text-gray-400 mb-4">Cara menghindari bug adalah dengan menerapkan praktik terbaik di seluruh siklus pengembangan, seperti memahami persyaratan, melakukan unit testing, code review, membuat test plan yang komprehensif, memanfaatkan automation testing, dan meningkatkan kolaborasi tim.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    3
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Format Bug Report untuk Scenario Aplikasi BMI Kelompok 3</h3>
+                                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm overflow-x-auto">
+                                    <table class="w-full text-left">
+                                        <tbody class="text-gray-300">
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Bug Title</td>
+                                                <td class="py-4">Perhitungan BMI salah saat input berat 60kg dan tinggi 170cm</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Bug ID</td>
+                                                <td class="py-4">BMI-001</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Step to reproduce</td>
+                                                <td class="py-4">1. Buka aplikasi BMI 2. Masukkan Berat = 60 3. Masukkan Tinggi = 170 4. Klik tombol “Hitung”</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Actual result</td>
+                                                <td class="py-4">Hasil BMI = 12.5</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Expected result</td>
+                                                <td class="py-4">Hasil BMI seharusnya = 20.8</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Build number</td>
+                                                <td class="py-4">Version 1.0.0</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Severity</td>
+                                                <td class="py-4">Major (High)</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Priority</td>
+                                                <td class="py-4">P2 - High</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Assignee</td>
+                                                <td class="py-4">Developer</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Reporter</td>
+                                                <td class="py-4">SQA (Software Quality Assurance)</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Reported on</td>
+                                                <td class="py-4">31-08-2025</td>
+                                            </tr>
+                                            <tr class="border-b border-yellow-400/10">
+                                                <td class="py-4 font-semibold">Testing on</td>
+                                                <td class="py-4">Android</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    4
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Konsep Penting</h3>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start gap-3 text-gray-300">
+                                        <svg class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span><strong>Bug Severity: </strong>Ukuran dampak bug pada fungsi software (Low, Minor/Medium, Major/High, Critical).</span>
+                                    </li>
+                                    <li class="flex items-start gap-3 text-gray-300">
+                                        <svg class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span><strong>Bug Priority: </strong>Ukuran dampak bug pada pengguna dan urgensi perbaikan (P1-Urgent/Critical, P2-High, P3-Medium, P4-Low).</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="fade-in-up">
+                <div class="bg-gradient-to-br from-yellow-400/10 via-purple-500/10 to-blue-500/10 rounded-3xl p-12 border-2 border-yellow-400/30 backdrop-blur-sm text-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-yellow-500/50">
+                        <svg class="w-8 h-8 text-[#0a0e27]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white via-yellow-100 to-yellow-400 bg-clip-text text-transparent mb-6">
+                        Kesimpulan
+                    </h2>
+                    
+                    <p class="text-xl text-gray-300 leading-relaxed max-w-4xl mx-auto">
+                        Test Scenario berfungsi sebagai gambaran umum "apa yang harus diuji", Test Case merinci "bagaimana melakukan pengujian" dengan langkah-langkah detail, data, serta hasil yang diharapkan dan aktual, seperti yang dicontohkan dalam pengujian aplikasi BMI. Sementara itu, Bug Report adalah laporan formal tentang masalah yang ditemukan, mengklasifikasikan bug berdasarkan severity (dampak) dan priority (urgensi perbaikan), serta dilengkapi dengan langkah-langkah reproduksi masalah.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="relative border-t border-yellow-400/20 py-8">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-gray-500">
+                &copy; 2025 Rangkuman Materi. Dibuat dengan 
+                <span class="text-yellow-400">dedikasi</span> untuk pembelajaran
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

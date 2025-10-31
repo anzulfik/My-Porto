@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Testing - Rangkuman Materi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-[#0a0e27] via-[#1a1f3a] to-[#0d1128] text-white">
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="animated-grid"></div>
+
+    <header class="fixed top-0 w-full z-50 bg-[#0a0e27]/90 backdrop-blur-xl shadow-lg shadow-yellow-900/10">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-yellow-400 via-yellow-300 to-yellow-200 bg-clip-text text-transparent flex items-center gap-2">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center shadow-lg shadow-yellow-500/50">
+                    <svg class="w-6 h-6 text-[#0a0e27]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                </div>
+                MATERI
+            </a>
+
+            <a href="index.html" class="px-6 py-2 border-2 border-yellow-400/50 text-yellow-400 rounded-full font-semibold hover:bg-yellow-400/10 hover:border-yellow-400 transition-all duration-300">
+                Kembali ke Portfolio
+            </a>
+        </nav>
+    </header>
+
+    <section class="relative min-h-[60vh] flex items-center justify-center px-6 pt-32 pb-10">
+        <div class="max-w-5xl w-full text-center relative z-10 fade-in-up">
+            <div class="inline-block mb-6">
+                <span class="px-6 py-2 rounded-full bg-gradient-to-r from-yellow-400/20 to-yellow-600/20 border border-yellow-400/30 text-yellow-300 text-sm font-semibold backdrop-blur-sm">
+                    📚 Rangkuman Materi
+                </span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                <span class="bg-gradient-to-r from-white via-yellow-100 to-yellow-400 bg-clip-text text-transparent">
+                    API Testing
+                </span>
+            </h1>
+            
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
+                API Testing, yaitu proses pengujian yang dilakukan pada Application Programming Interface (API) untuk memastikan fungsinya sesuai spesifikasi, dapat menangani berbagai skenario, dan menghasilkan output yang benar dari input tertentu.
+            </p>
+        </div>
+    </section>
+
+    <section class="relative py-20 px-6">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Apa Itu API Testing?
+                    </h2>
+                </div>
+
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm section-card">
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        API Testing adalah proses pengujian yang dilakukan pada <i>Application Programming Interface</i> (API). Tujuannya adalah untuk memastikan bahwa API berfungsi sesuai spesifikasi, dapat menangani berbagai skenario dengan benar, dan menghasilkan output yang tepat ketika menerima input tertentu.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Mengapa API Testing Penting?
+                    </h2>
+                </div>
+
+                <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-2xl p-8 border border-yellow-400/20 backdrop-blur-sm section-card">
+                    <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                        Testing Plan memiliki 19 komponen penting, antara lain:
+                    </p>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">1</div>
+                            </div>
+                            <p class="font-semibold text-white">Memastikan API berfungsi sesuai spesifikasi dan menghasilkan output yang benar.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">2</div>
+                            </div>
+                            <p class="font-semibold text-white">Meningkatkan keandalan sistem dengan mendeteksi bug sejak awal.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">3</div>
+                            </div>
+                            <p class="font-semibold text-white">Menjamin keamanan API dari akses tidak sah dan potensi celah.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">4</div>
+                            </div>
+                            <p class="font-semibold text-white">Mengukur performa API di bawah beban untuk stabilitas aplikasi.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">5</div>
+                            </div>
+                            <p class="font-semibold text-white">Mempercepat siklus pengembangan melalui otomatisasi pengujian.</p>
+                        </div>
+
+                        <div class="bg-[#0a0e27]/50 rounded-xl p-5 border border-yellow-400/10 hover:border-yellow-400/30 transition-all">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-400/20 flex items-center justify-center text-yellow-400 font-bold">6</div>
+                            </div>
+                            <p class="font-semibold text-white">Menjadi pondasi penting bagi integrasi antar sistem yang lancar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Tools API Testing
+                    </h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 rounded-lg flex items-center justify-center">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEuCrOII1fGYj7H8bUOIIed6co1fbXFUyzhg&s" alt="junit5">
+                            </div>
+                            <h3 class="text-xl font-bold text-white">Postman</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm">
+                            <strong>Fitur Utama: </strong> Mengirim request HTTP (GET, PUT, DELETE, dll.), mengelola environment, otomatisasi testing, collection, dokumentasi API, mock server, dan monitoring.
+                        </p>
+                        <div class="space-y-4 mt-2">
+                            <h5 class="text-green-400 font-semibold mb-3 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                Keunggulan:
+                            </h5>
+                            <ul class="space-y-2 ml-7">
+                                <li class="text-gray-400 text-sm">• User-Friendly</li>
+                                <li class="text-gray-400 text-sm">• Mendukung berbagai metode HTTP</li>
+                                <li class="text-gray-400 text-sm">• Manajemen Koleksi</li>
+                                <li class="text-gray-400 text-sm">• Dukungan otentikasi</li>
+                                <li class="text-gray-400 text-sm">• Testing dan Automation</li>
+                                <li class="text-gray-400 text-sm">• Environment dan VariabelsEnvironment dan Variabels</li>
+                                <li class="text-gray-400 text-sm">• Visualisasi response</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm section-card">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 rounded-lg flex items-center justify-center">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzEyZYdisVnKQNb2Q8CFCNnB2mcycwQnBtEw&s" alt="jest">
+                            </div>
+                            <h3 class="text-xl font-bold text-white">SoapUI</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm">
+                            <strong>Fitur Utama: </strong> Mendukung SOAP dan REST API, mampu membuat functional testing, security testing, dan load testing, serta mendukung data-driven testing (mengimpor data dari Excel, database).
+                        </p>
+                        <div class="space-y-4 mt-2">
+                            <h5 class="text-green-400 font-semibold mb-3 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                Keunggulan:
+                            </h5>
+                            <ul class="space-y-2 ml-7">
+                                <li class="text-gray-400 text-sm">• Sangat kuat untuk SOAP API (yang berbasis XML).</li>
+                                <li class="text-gray-400 text-sm">• Mendukung pengujian tingkat lanjut: security, performance, load.</li>
+                                <li class="text-gray-400 text-sm">• Cocok untuk enterprise testing dengan skenario kompleks.</i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-20 fade-in-up">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white to-yellow-400 bg-clip-text text-transparent">
+                        Anatomi Request & Response API
+                    </h2>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    1
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Anatomi Request AP</h3>
+                                <p class="text-gray-400 mb-4">Request adalah permintaan yang dikirim dari klien ke server untuk mengakses atau memanipulasi data melalui API.</p>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start gap-2 text-gray-300">
+                                        <svg class="w-5 h-5 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span><strong>Method (HTTP Verb): </strong>Menentukan aksi (misalnya GET, POST, PUT, DELETE).</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-gray-300">
+                                        <svg class="w-5 h-5 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span><strong>URL: </strong>Alamat resource yang ingin diakses atau dimodifikasi.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative timeline-item">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-bold text-white border-4 border-[#0a0e27]">
+                                    2
+                                </div>
+                            </div>
+                            <div class="flex-1 bg-gradient-to-br from-[#1a1f3a]/50 to-[#0a0e27]/50 rounded-xl p-6 border border-yellow-400/20 backdrop-blur-sm hover:border-yellow-400/40 transition-all">
+                                <h3 class="text-2xl font-bold text-white mb-3">Anatomi Response API</h3>
+                                <p class="text-gray-400 mb-4">Response adalah balasan yang diberikan oleh server setelah memproses request.</p>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start gap-2 text-gray-300">
+                                        <svg class="w-5 h-5 text-yellow-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span><strong>Status Code: </strong>Kode numerik yang menandakan hasil eksekusi (misalnya 200 OK, 404 Not Found, 401 Unauthorized).</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="fade-in-up">
+                <div class="bg-gradient-to-br from-yellow-400/10 via-purple-500/10 to-blue-500/10 rounded-3xl p-12 border-2 border-yellow-400/30 backdrop-blur-sm text-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-yellow-500/50">
+                        <svg class="w-8 h-8 text-[#0a0e27]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    
+                    <h2 class="text-4xl font-bold bg-gradient-to-r from-white via-yellow-100 to-yellow-400 bg-clip-text text-transparent mb-6">
+                        Kesimpulan
+                    </h2>
+                    
+                    <p class="text-xl text-gray-300 leading-relaxed max-w-4xl mx-auto">
+                        API Testing, sebuah proses pengujian krusial yang memastikan Application Programming Interface (API) berfungsi sesuai spesifikasi, handal, aman, dan efisien. Pentingnya API Testing ditekankan karena kemampuannya mendeteksi bug lebih awal, meningkatkan keandalan dan keamanan sistem, mempercepat pengembangan melalui otomatisasi, serta menjadi fondasi integrasi yang lancar antar sistem.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="relative border-t border-yellow-400/20 py-8">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-gray-500">
+                &copy; 2025 Rangkuman Materi. Dibuat dengan 
+                <span class="text-yellow-400">dedikasi</span> untuk pembelajaran
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
